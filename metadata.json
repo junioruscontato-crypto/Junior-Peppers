@@ -1,0 +1,5 @@
+{
+  "name": "Perspective AI",
+  "description": "Upload an image and generate 4 unique scene variations. Changes camera angles and dynamically repositions characters while maintaining visual consistency.",
+  "requestFramePermissions": []
+}
